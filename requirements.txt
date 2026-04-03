@@ -1,0 +1,7 @@
+```txt
+streamlit
+numpy
+matplotlib
+pillow
+scipy
+opencv-python-headless
